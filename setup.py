@@ -7,7 +7,7 @@ setup(
     name="isaaclab_parallel_transmission",
     version="0.1.0",
     description="Parallel-transmission actuators, robots, tasks, and AMP integration for Isaac Lab",
-    license="BSD-3-Clause",
+    license="BSD-3-Clause AND CC-BY-NC-ND-4.0",
     packages=find_packages(include=["isaaclab_parallel_transmission", "isaaclab_parallel_transmission.*"]),
     include_package_data=True,
     python_requires=">=3.10",

@@ -124,9 +124,16 @@ computation time on your hardware.
 
 ## License
 
-See the [project license (BSD-3-Clause)](LICENSE) and the notices for
+Project code is licensed under [BSD-3-Clause](LICENSE).
+
+The Schaeffler robot assets are licensed under
+[CC BY-NC-ND 4.0](isaaclab_parallel_transmission/assets/robots/Schaeffler/LICENSE).
+Noncommercial use and sharing of unchanged assets with attribution are allowed.
+Private noncommercial modifications and necessary format conversions are allowed.
+Commercial use and sharing of adapted assets require separate permission.
+
+See the third-party notices for
 [Isaac Lab](isaaclab_parallel_transmission/LICENSE.isaaclab),
 [EngineAI](isaaclab_parallel_transmission/algorithms/rsl_rl/amp/LICENSE.engineai),
 [Humanoid-Gym](isaaclab_parallel_transmission/tasks/manager_based/locomotion/bipedal_leg/LICENSE.humanoid_gym)
-and [three.js](docs/diagrams/vendor/LICENSE.three.txt). The code license does
-not grant additional redistribution rights for robot assets.
+and [three.js](docs/diagrams/vendor/LICENSE.three.txt).
