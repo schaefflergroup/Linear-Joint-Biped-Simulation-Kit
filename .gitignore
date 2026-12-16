@@ -1,0 +1,18 @@
+# This extension owns its USD assets; the parent checkout ignores USD by default.
+!isaaclab_parallel_transmission/assets/robots/**/*.usd
+!isaaclab_parallel_transmission/assets/robots/**/*.usda
+!isaaclab_parallel_transmission/assets/robots/**/*.usdc
+!isaaclab_parallel_transmission/assets/robots/**/*.usdz
+# Keep the bundled helper tests when the parent checkout ignores tests/.
+!tools/isaacsim/isaaclab_parallel_transmission_cfg_extension/tests/
+artifacts/
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+**/logs/*
+!/logs/.gitkeep
+outputs/
+camera_outputs/

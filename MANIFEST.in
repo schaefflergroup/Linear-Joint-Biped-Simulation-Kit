@@ -1,0 +1,12 @@
+include README.md
+include LICENSE
+include .gitattributes
+recursive-include config *.toml
+recursive-include docs *.md *.json
+recursive-include scripts *.py
+recursive-include tools *.py *.md *.toml
+recursive-include test *.py
+recursive-include isaaclab_parallel_transmission/assets/robots *
+recursive-include isaaclab_parallel_transmission/tasks/manager_based/locomotion/bipedal_leg/tools *.py
+recursive-include isaaclab_parallel_transmission *.json *.npz README.md LICENSE.*
+recursive-exclude * __pycache__ *.pyc

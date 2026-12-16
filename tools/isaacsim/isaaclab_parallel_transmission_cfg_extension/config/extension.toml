@@ -1,0 +1,16 @@
+[package]
+version = "0.1.0"
+category = "isaaclab"
+readme = "README.md"
+title = "Isaac Lab Parallel Transmission CFG Generator"
+author = "Isaac Lab Project Developers"
+maintainer = "Isaac Lab Project Developers"
+description = "Isaac Sim UI extension for generating Isaac Lab linkage and pitch/roll transmission actuator geometry kwargs from USD markers."
+keywords = ["isaaclab", "actuator", "linkage", "parallel-transmission", "usd", "ui"]
+
+[dependencies]
+"omni.ui" = {}
+"omni.usd" = {}
+
+[[python.module]]
+name = "isaaclab_parallel_transmission_cfg"

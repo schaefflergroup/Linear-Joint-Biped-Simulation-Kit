@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linkage geometry · Parallel Transmission</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {"imports": {"three": "./vendor/three.module.min.js"}}
+  </script>
+  <script type="module" src="diagrams.js"></script>
+</head>
+<body>
+  <main>
+    <header class="page-heading">
+      <p class="eyebrow">Isaac Lab · Parallel Transmission</p>
+      <h1>Linkage geometry</h1>
+    </header>
+    <noscript><p class="notice">Enable JavaScript for the three.js diagrams. Static figures and their definitions are also included in the repository README.</p></noscript>
+    <p id="viewer-error" class="notice" role="alert" hidden></p>
+
+    <section aria-labelledby="points-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / Geometry</p><h2 id="points-heading">Which points move with the linkage?</h2></div>
+        <p>Fixed points stay attached to the transmission root. Moving points follow the drive or output.</p>
+      </div>
+      <div class="controls">
+        <label>Mechanism
+          <select id="mechanism">
+            <option value="type1b">Type 1B · Four-bar</option>
+            <option value="type1a">Type 1A · Bell-crank / three-bar</option>
+            <option value="type2">Type 2 · Dual linear</option>
+            <option value="type3">Type 3 · Dual rotary crank</option>
+          </select>
+        </label>
+        <label class="angle-control" for="angle"><span id="angle-label">Output angle</span>
+          <input id="angle" type="range" min="-20" max="20" value="0" step="0.5">
+          <output id="angle-value" for="angle">0.0°</output>
+        </label>
+        <label class="angle-control" for="roll" hidden>Roll
+          <input id="roll" type="range" min="-5" max="5" value="0" step="0.5">
+          <output id="roll-value" for="roll">0.0°</output>
+        </label>
+        <button id="reset" type="button">Reference pose</button>
+      </div>
+      <figure id="geometry-figure">
+        <figcaption class="figure-heading">
+          <div><p class="eyebrow">Point definitions</p><h3 id="geometry-title">Type 1B · A / B / C / P / O</h3></div>
+          <p id="pose-caption">Reference pose · q = 0.0°</p>
+        </figcaption>
+        <div id="geometry-stage" class="geometry-stage">
+          <canvas id="geometry-canvas" role="img" aria-label="Three-dimensional schematic of the linkage. Named pins and their definitions are overlaid on the drawing."></canvas>
+          <svg id="point-overlay" viewBox="0 0 1440 510" role="img" aria-label="Fixed mounts A, P and O; moving pins B and C."></svg>
+        </div>
+        <div class="geometry-footer">
+          <p id="members">AB drive · PB input rocker · BC coupler · CO output rocker · OP fixed ground</p>
+          <p><span class="swatch drive"></span>Drive <span class="swatch output"></span>Output <span class="swatch frame"></span>Frame / passive links <span class="measurement" id="length-value">AB = 308.49 mm</span></p>
+          <small id="geometry-note">Schaeffler knee reference geometry in a drawing frame. “Fixed” means fixed to the transmission root link.</small>
+        </div>
+      </figure>
+      <p class="explanation" id="point-frames"></p>
+    </section>
+    <footer class="page-footer">Schematic geometry · Use your robot's dimensions and joint limits for simulation.</footer>
+  </main>
+</body>
+</html>

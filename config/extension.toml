@@ -1,0 +1,18 @@
+[package]
+version = "0.1.0"
+title = "Parallel Transmission"
+description = "Parallel-transmission actuators, Schaeffler and AGIB robots, tasks, and AMP integration."
+readme = "README.md"
+category = "robotics"
+keywords = ["robotics", "actuators", "parallel-transmission", "locomotion"]
+
+[dependencies]
+"isaaclab" = {}
+"isaaclab_assets" = {}
+"isaaclab_tasks" = {}
+
+[core]
+reloadable = false
+
+[[python.module]]
+name = "isaaclab_parallel_transmission"

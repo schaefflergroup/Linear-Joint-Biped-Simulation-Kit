@@ -1,0 +1,27 @@
+{
+  "joint_names": [
+    "right_hip_roll_revol_jnt",
+    "left_hip_roll_revol_jnt",
+    "right_hip_yaw_revol_jnt",
+    "left_hip_yaw_revol_jnt",
+    "right_hip_pitch_revol_jnt",
+    "left_hip_pitch_revol_jnt",
+    "right_knee_pitch_revol_jnt",
+    "left_knee_pitch_revol_jnt",
+    "right_ankle_pitch_revol_jnt",
+    "left_ankle_pitch_revol_jnt",
+    "right_ankle_roll_revol_jnt",
+    "left_ankle_roll_revol_jnt"
+  ],
+  "root_body_index": 0,
+  "key_body_indices": {
+    "right_ankle_3_link": 11,
+    "left_ankle_3_link": 12
+  },
+  "joint_position_unit": "rad",
+  "linear_velocity_unit": "m/s",
+  "quaternion_order": "wxyz",
+  "motions": [
+    {"file": "schaeffler_bipedal_leg_run.npz", "start_frame": 64, "end_frame": 155, "root_height_offset": 0.17}
+  ]
+}
