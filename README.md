@@ -17,6 +17,27 @@ open-source Isaac Lab extension to model coupled biped linkages this way.
 [Explore the geometry](docs/diagrams/README.md) ·
 [Configure your own robot](#configure-your-own-robot)
 
+## Schaeffler linear joint modules
+
+Schaeffler's prototype linear actuator platform offers modules for humanoid
+robot joints, with choices to match your load, travel and integration needs.
+
+- **Force range:** maximum thrust ratings from 500 to 7,500 N across the portfolio.
+- **Size options:** strokes from 35 to 110 mm, with module weights starting at
+  0.28 kg without an electronic control unit (ECU).
+- **Integration options:** configurations with or without an ECU.
+
+See the [linear joint modules product overview (PDF)](docs/actuators/Schaeffler%20Humanoid%20Product_Roadmap_Linear%20Joint%20Modules_onepage%20-%20To%20C.pdf)
+for specifications by model, including thrust, speed, stroke, weight and dimensions.
+All dimensions listed in the product overview can be adjusted based on customer
+requirements.
+
+The Schaeffler simulation examples use **SGC-LJ-46-3.5** and **SGC-LJ-61-6.5**
+linear joint modules.
+
+Use this simulation kit to explore how linkage geometry converts linear
+actuator force into joint torque in Isaac Lab.
+
 ## Install on Windows
 
 Start with a working [Isaac Lab installation](https://github.com/isaac-sim/IsaacLab/tree/4df6560e187f2cc66685b41b21b259f4485d0c22/docs/source/setup/installation)
