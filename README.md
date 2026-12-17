@@ -1,6 +1,10 @@
 # Bipeds with Linear Actuators and Prismatic Joints in Isaac Lab
 
-`isaaclab_parallel_transmission` models how leverage changes as a linkage moves.
+**Reuse rotary-joint policies on robots driven by linear actuators.**
+
+`isaaclab_parallel_transmission` lets policies keep rotary output-joint
+observations and commands while modeling linear drives and changing linkage
+leverage in Isaac Lab.
 It maps actuator forces and motor torques to your robot's existing output joints
 without adding closed loops to PhysX. To our knowledge, this is the first
 open-source Isaac Lab extension to model coupled biped linkages this way.
@@ -81,6 +85,13 @@ python scripts/reinforcement_learning/rsl_rl/play.py --task Isaac-Velocity-Flat-
 Playback exports TorchScript and ONNX policies beside the checkpoint in
 `exported/`. See the [locomotion guide](isaaclab_parallel_transmission/tasks/manager_based/locomotion/bipedal_leg/README.md)
 for AMP, terrain options and reference motion replay.
+
+To reuse a compatible rotary-joint policy, preserve its observation layout and
+history, joint order, action scaling, offsets and control rate. Use the
+[joint command modes](docs/actuators/drive_feedback.md#command-modes-and-units)
+and configure your robot's linkage geometry, gains and actuator limits. Evaluate
+the policy in simulation and fine-tune as needed. Hardware deployment requires
+the corresponding command and feedback mapping in your robot's controller.
 
 ## Configure your own robot
 
