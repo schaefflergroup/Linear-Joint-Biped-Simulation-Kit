@@ -46,7 +46,8 @@ actuator force into joint torque in Isaac Lab.
 
 Start with a working [Isaac Lab installation](https://github.com/isaac-sim/IsaacLab/tree/4df6560e187f2cc66685b41b21b259f4485d0c22/docs/source/setup/installation)
 and Git LFS. The examples use Isaac Sim 5.1 and Python 3.11. Training also
-needs `isaaclab_rl` and `rsl-rl-lib==5.0.1`.
+needs `isaaclab_rl` and `rsl-rl-lib==5.0.1`. The compatibility baseline is Isaac Lab commit
+`4df6560e187f2cc66685b41b21b259f4485d0c22`.
 
 From the repository root, activate your Isaac Lab environment and install:
 
