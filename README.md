@@ -94,6 +94,14 @@ and configure your robot's linkage geometry, gains and actuator limits. Evaluate
 the policy in simulation and fine-tune as needed. Hardware deployment requires
 the corresponding command and feedback mapping in your robot's controller.
 
+### Recommended control mode
+
+For policies that command joint angles, use
+[`output_joint_position`](docs/actuators/drive_feedback.md#command-modes-and-units)
+(out-joint position). The policy stays in rotary output-joint coordinates while
+the transmission maps joint effort to linear-actuator force, so it can be
+trained with rotary joints; direct prismatic-joint training is not required.
+
 ## Configure your own robot
 
 1. Start with a USD that exposes one revolute output joint (Type 1) or a

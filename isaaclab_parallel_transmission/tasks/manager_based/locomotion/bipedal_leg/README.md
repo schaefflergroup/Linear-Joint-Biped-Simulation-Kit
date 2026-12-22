@@ -22,6 +22,9 @@ Change `--task` to select a different preset:
 | Use [drive encoders](../../../../../docs/actuators/drive_feedback.md) | `Isaac-Velocity-Flat-Schaeffler-Bipedal-Leg-Drive-Feedback-v0` |
 | Skip display-joint updates | `Isaac-Velocity-Flat-Schaeffler-Bipedal-Leg-Fast-v0` |
 
+The standard tasks command rotary output-joint angles. The `-Linear` tasks
+command actuator lengths directly while retaining rotary output-joint observations.
+
 See [registered tasks](__init__.py) for other combinations. Use one GPU for AMP.
 
 ## Monitor and resume
