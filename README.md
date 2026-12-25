@@ -2,11 +2,14 @@
 
 **Reuse rotary-joint policies on robots driven by linear actuators.**
 
-`isaaclab_parallel_transmission` lets policies keep rotary output-joint
-observations and commands while modeling linear drives and changing linkage
-leverage in Isaac Lab.
-It maps actuator forces and motor torques to your robot's existing output joints
-without adding closed loops to PhysX. To our knowledge, this is the first
+`isaaclab_parallel_transmission` separates the policy-facing control interface
+from the mechanism-specific transmission model. In the recommended
+output-joint mode, policies observe and command rotary output joints while the
+transmission models how actuator forces and motor torques act through the
+configured linkage. You can adjust geometry within the four supported
+mechanism types without putting linkage-specific mechanics in the policy. The
+transmission models this behavior in Isaac Lab without adding closed loops to
+PhysX. To our knowledge, this is the first
 open-source Isaac Lab extension to model coupled biped linkages this way.
 
 - **Four mechanisms:** bell-crank, four-bar, dual linear and dual rotary drives.
