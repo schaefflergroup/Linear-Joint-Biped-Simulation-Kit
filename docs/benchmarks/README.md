@@ -1,5 +1,7 @@
 # Actuator benchmarks
 
+**English** | [简体中文](README_zh-CN.md)
+
 Measure Full/Fast actuator computation and check numerical agreement using
 synthetic mechanisms. Run these commands from the repository root in your
 [Isaac Lab environment](../../README.md#install-on-windows):

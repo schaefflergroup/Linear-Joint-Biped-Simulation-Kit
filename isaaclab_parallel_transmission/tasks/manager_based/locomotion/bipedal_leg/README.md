@@ -1,5 +1,7 @@
 # Schaeffler locomotion
 
+**English** | [简体中文](README_zh-CN.md)
+
 Train the floating-base biped to follow velocity commands. Run these commands
 from the repository root after [installation](../../../../../README.md#install-on-windows).
 

@@ -1,5 +1,7 @@
 # Isaac Lab Parallel Transmission CFG Generator
 
+**English** | [简体中文](README_zh-CN.md)
+
 Generate a Python actuator configuration from the joints and markers in an
 open USD stage. The extension reads the stage without modifying it.
 

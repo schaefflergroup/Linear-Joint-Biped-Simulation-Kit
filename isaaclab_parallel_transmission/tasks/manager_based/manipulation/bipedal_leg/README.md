@@ -1,5 +1,7 @@
 # Schaeffler keyboard showcase
 
+**English** | [简体中文](README_zh-CN.md)
+
 Move a fixed-base biped and watch the four-bar hips and knees and dual-linear
 ankles follow the joint targets. For walking, use the [locomotion tasks](../../locomotion/bipedal_leg/README.md).
 

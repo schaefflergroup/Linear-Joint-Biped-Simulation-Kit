@@ -1,5 +1,7 @@
 # Bipeds with Linear Actuators and Prismatic Joints in Isaac Lab
 
+**English** | [简体中文](README_zh-CN.md)
+
 **Reuse rotary-joint policies on robots driven by linear actuators.**
 
 `isaaclab_parallel_transmission` separates the policy-facing control interface

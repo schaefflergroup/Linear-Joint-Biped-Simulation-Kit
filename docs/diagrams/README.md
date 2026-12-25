@@ -1,5 +1,7 @@
 # Linkage geometry viewer
 
+**English** | [简体中文](README_zh-CN.md)
+
 Explore the four linkages in a browser and see how their drives move with
 the output joints. The viewer uses schematic geometry and runs independently
 of Isaac Sim.
